@@ -1,0 +1,8 @@
+# Ignore environment files
+server/.env
+
+# Ignore node_modules (they can be re-installed)
+node_modules/
+
+# Optional: ignore logs
+*.log
