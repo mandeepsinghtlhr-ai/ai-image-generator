@@ -4,5 +4,8 @@ server/.env
 # Ignore node_modules (they can be re-installed)
 node_modules/
 
+# Ignore Vite build output
+dist/
+
 # Optional: ignore logs
 *.log
